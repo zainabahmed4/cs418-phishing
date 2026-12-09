@@ -1,5 +1,3 @@
-**[Read the one-page summary of this project](PUBLIC-REPORT.md)**
-
 ## Main Findings (Narrative Analysis)
 
 - In the UCI Phishing Websites dataset, 14.31% of phishing sites and 91.44% of legitimate sites fell into SSL category `1`.
